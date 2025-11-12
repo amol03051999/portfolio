@@ -3,32 +3,32 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
-    image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    title: "Doctor Appointment Booking System",
+    description: "Developed a full-stack web platform enabling patients to book, manage, and pay for doctor appointments online.",
+    image: "/projects/project01.png",
+    tags: ["React JS", "TailwindCSS", "Node.js", "express.js","MongoDB"],
+    demoUrl: "https://prescripto-frontend-fcb4.onrender.com",
+    githubUrl: "https://github.com/amol03051999/Prescripto",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Chat-App",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
-    image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
-    demoUrl: "#",
-    githubUrl: "#",
+      "Built a real-time chat application using the MERN stack with instant message delivery powered by Socket.IO.",
+    image: "/projects/project02.png",
+    tags: ["React JS", "TailwindCSS", "Node.js", "express.js","MongoDB"],
+    demoUrl: "https://quick-chat-six-smoky.vercel.app/login",
+    githubUrl: "https://github.com/amol03051999/Quick_Chat",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "Petcare-app",
     description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
-    image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "#",
-    githubUrl: "#",
+      "Developed a React-based pet management platform enabling users to create detailed pet profiles with health, activity, and medical history tracking.",
+    image: "/projects/project03.png",
+    tags: ["React", "Firebase", "TailwindCSS"],
+    demoUrl: "https://ubiquitous-marshmallow-c90591.netlify.app/",
+    githubUrl: "https://github.com/amol03051999/petcare-app",
   },
 ];
 
@@ -100,7 +100,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/amol03051999"
           >
             Check My Github <ArrowRight size={16} />
           </a>
